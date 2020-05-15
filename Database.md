@@ -35,4 +35,8 @@ In all tables, the id is the primary key unless stated otherwise, foreign keys a
 * **deleted** - boolean, a field to allow for soft deletes of candidates.
 * **timestamps** - created at and updated at for candidate records.
 
+## Companies
+
+This is a meta table required for the managing of different companies of recruiters that use clear ats.
+
  
